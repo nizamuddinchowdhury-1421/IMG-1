@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Ops Primer",
+      "hasCanvas": false,
+      "bodyTextLen": 1150,
+      "bodyTextHash": "1a971d52ffce2ec01c032644a1073985e9ae09508d499d1d9c7442a56e73e371",
+      "bodyTextPrefix": "Ops Primer Home Learn Scenarios Practice Industry & operations O",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Ops Primer",
+      "hasCanvas": false,
+      "bodyTextLen": 1150,
+      "bodyTextHash": "461bb79b75751e87c53b145a8eef0a415414d04ae305cc55f4101a948f8c055e",
+      "bodyTextPrefix": "Ops Primer Industry & operations Operations, explained simply. S",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}

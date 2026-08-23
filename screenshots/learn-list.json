@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/learn",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Ops Primer",
+      "hasCanvas": false,
+      "bodyTextLen": 1878,
+      "bodyTextHash": "65b3e35364bddf2ed62be8959c2d456060264c9198ae665032f4ec7df923e98b",
+      "bodyTextPrefix": "Ops Primer Home Learn Scenarios Practice LESSONS Learn the basic",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/learn-list.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Ops Primer",
+      "hasCanvas": false,
+      "bodyTextLen": 1878,
+      "bodyTextHash": "6c9e73bc963483a0c3d41598bdc28c57ebcb001587d8b137def45b821b6d1bf4",
+      "bodyTextPrefix": "Ops Primer LESSONS Learn the basics Ten short reads. Simple lang",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/learn-list-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/learn-list.json"
+}

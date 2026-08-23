@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/learn/what-is-ops",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Ops Primer",
+      "hasCanvas": false,
+      "bodyTextLen": 1627,
+      "bodyTextHash": "25fea2aeb765b0e9f80ab289019d2e83992dbc5785c38c8fc27828970395774a",
+      "bodyTextPrefix": "Ops Primer Home Learn Scenarios Practice All lessons Lesson 01 4",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/lesson.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Ops Primer",
+      "hasCanvas": false,
+      "bodyTextLen": 1627,
+      "bodyTextHash": "449fed08aae9322b893268853b445abb056ae8c969cd5da575c12c7c333cc214",
+      "bodyTextPrefix": "Ops Primer All lessons Lesson 01 4 min What operations managemen",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/lesson-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/lesson.json"
+}

@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/scenarios/midnight-crash",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Ops Primer",
+      "hasCanvas": false,
+      "bodyTextLen": 1045,
+      "bodyTextHash": "5fe9b4f4ff209fa57bcbfa6b1e87146aa77a6e8abc8beb17c1991e4a953f0b0f",
+      "bodyTextPrefix": "Ops Primer Home Learn Scenarios Practice All scenarios Software ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/scenario.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Ops Primer",
+      "hasCanvas": false,
+      "bodyTextLen": 1045,
+      "bodyTextHash": "1801eb962586459738e694008fe2d600c989e5c26347eedc7db89a82bd5e3e08",
+      "bodyTextPrefix": "Ops Primer All scenarios Software Capacity The midnight crash 3 ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/scenario-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/scenario.json"
+}

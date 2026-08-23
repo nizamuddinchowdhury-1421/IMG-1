@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/scenarios",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Ops Primer",
+      "hasCanvas": false,
+      "bodyTextLen": 1062,
+      "bodyTextHash": "fb143fb3234321dfdc8dfb14c175dfdc5df38cbb7788d78d79bf12f3a18315f3",
+      "bodyTextPrefix": "Ops Primer Home Learn Scenarios Practice SCENARIOS Workplace sto",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/scenarios-list.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Ops Primer",
+      "hasCanvas": false,
+      "bodyTextLen": 1062,
+      "bodyTextHash": "48f87bbeaf0cf98d5b9ca8f595bed9603465bd7089ca449d7fa9aca53b7b9f8d",
+      "bodyTextPrefix": "Ops Primer SCENARIOS Workplace stories, with answers Read a shor",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/scenarios-list-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/scenarios-list.json"
+}

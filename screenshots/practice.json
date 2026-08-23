@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/practice",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Ops Primer",
+      "hasCanvas": false,
+      "bodyTextLen": 401,
+      "bodyTextHash": "75f38f0dc6699a5e119f04d2bdf5476bbcac1173630ceed3b40fc9626b4ed7bd",
+      "bodyTextPrefix": "Ops Primer Home Learn Scenarios Practice PRACTICE Test yourself ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/practice.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Ops Primer",
+      "hasCanvas": false,
+      "bodyTextLen": 401,
+      "bodyTextHash": "00613efc44b33a04864daf91c13afc42503a5745b32ad77100e1ecc69d4695c7",
+      "bodyTextPrefix": "Ops Primer PRACTICE Test yourself One question at a time. You ge",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/practice-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/practice.json"
+}
